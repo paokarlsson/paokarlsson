@@ -2,7 +2,7 @@
 
 Här är mina projekt. De flesta är små webbappar utan byggsteg och utan beroenden, och många är byggda tillsammans med AI-agenter.
 
-**Status:** 🟢 aktivt, uppdateras nu · 🟡 under utveckling · 🧪 labb eller prototyp · ✅ fungerar, vilar just nu · 📦 arkiverat
+**Status:** 🟢 aktivt, uppdateras nu · 🟡 under utveckling · 🧪 labb eller prototyp · ✅ fungerar, vilar just nu
 
 ## Spel
 
@@ -37,10 +37,3 @@ Här är mina projekt. De flesta är små webbappar utan byggsteg och utan beroe
 | <img src="assets/psykologen.svg" width="56" alt=""> | **[Psykologen](https://github.com/paokarlsson/psykologen)** | Lärprojekt i fullstack med Angular, Java och ett AI-API. Ingen riktig psykolog. | 🧪 Labb |
 | <img src="assets/kardborre.svg" width="56" alt=""> | **[Kardborre](https://github.com/paokarlsson/kardborre)**<br>[Öppna](https://paokarlsson.github.io/kardborre/) | En hyllning till växten som uppfann kardborrebandet: botanik, folktro, frön och odling. | ✅ Klar |
 | <img src="assets/tech-blogg.svg" width="56" alt=""> | **[tech-blogg](https://github.com/paokarlsson/tech-blogg)**<br>[Läs](https://paokarlsson.github.io/tech-blogg/) | Min blogg på svenska och engelska, byggd med Eleventy. | 🟢 Publicerad |
-
-## Bakom kulisserna
-
-| | Projekt | Beskrivning | Status |
-|:-:|---|---|---|
-| <img src="assets/apps-backend.svg" width="56" alt=""> | **[apps-backend](https://github.com/paokarlsson/apps-backend)** | Gemensam server (Cloudflare Worker) för flera av apparna: håller nycklarna, cachar och har en budget per app. | 🟢 Aktivt |
-| <img src="assets/trains.svg" width="56" alt=""> | **[trains](https://github.com/paokarlsson/trains)** | Slutuppgift i en C++-kurs: simulering av tåg, stationer och tidtabell. | 📦 Arkiverat |
