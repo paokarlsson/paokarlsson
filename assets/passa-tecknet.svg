@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Passa tecknet</title>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#7ad3ff" stroke="#111" stroke-width="12"/>
+  <g>
+    <!-- Hård skugga: samma hand förskjuten 16 px -->
+    <path d="M184 292 L184 172 A20 20 0 0 1 224 172 L224 236 L228 236 L228 148 A20 20 0 0 1 268 148 L268 236 L272 236 L272 162 A20 20 0 0 1 312 162 L312 242 L316 242 L316 200 A17 17 0 0 1 350 200 L350 336 Q350 396 290 396 L238 396 Q200 396 182 364 L120 290 A22 22 0 0 1 154 262 Z" fill="#111" stroke="#111" stroke-width="16" stroke-linejoin="round" transform="translate(16 16)"/>
+    <!-- Handen i --sol med svart kontur -->
+    <path d="M184 292 L184 172 A20 20 0 0 1 224 172 L224 236 L228 236 L228 148 A20 20 0 0 1 268 148 L268 236 L272 236 L272 162 A20 20 0 0 1 312 162 L312 242 L316 242 L316 200 A17 17 0 0 1 350 200 L350 336 Q350 396 290 396 L238 396 Q200 396 182 364 L120 290 A22 22 0 0 1 154 262 Z" fill="#ffd23f" stroke="#111" stroke-width="16" stroke-linejoin="round"/>
+    <!-- Två böjda pilar som passar runt: --korall och --mint -->
+    <g stroke-linejoin="round">
+    <path d="M81 205 A184 184 0 0 1 193 89" fill="none" stroke="#111" stroke-width="44" stroke-linecap="round"/>
+    <path d="M231 75 L179 62 L200 119 Z" fill="#ff6b5b" stroke="#111" stroke-width="12"/>
+    <path d="M81 205 A184 184 0 0 1 193 89" fill="none" stroke="#ff6b5b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M431 319 A184 184 0 0 1 319 435" fill="none" stroke="#111" stroke-width="44" stroke-linecap="round"/>
+    <path d="M281 449 L333 462 L312 405 Z" fill="#43d6a0" stroke="#111" stroke-width="12"/>
+    <path d="M431 319 A184 184 0 0 1 319 435" fill="none" stroke="#43d6a0" stroke-width="16" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
