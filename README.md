@@ -2,7 +2,7 @@
 
 Här är mina projekt. De flesta är små webbappar utan byggsteg och utan beroenden, och många är byggda tillsammans med AI-agenter.
 
-**Status:** 🟢 aktivt, uppdateras nu · 🟡 under utveckling · 🧪 labb eller prototyp · 📐 designfas · ✅ fungerar, vilar just nu
+**Status:** 🟢 aktivt, uppdateras nu · 🟡 under utveckling · 🧪 labb eller prototyp · ✅ fungerar, vilar just nu
 
 ## Spel
 
@@ -33,10 +33,3 @@ Här är mina projekt. De flesta är små webbappar utan byggsteg och utan beroe
 | <img src="assets/psykologen.svg" width="56" alt=""> | **[Psykologen](https://github.com/paokarlsson/psykologen)** | Lärprojekt i fullstack med Angular, Java och ett AI-API. Ingen riktig psykolog. | 🧪 Labb |
 | <img src="assets/kardborre.svg" width="56" alt=""> | **[Kardborre](https://github.com/paokarlsson/kardborre)**<br>[Öppna](https://paokarlsson.github.io/kardborre/) | En hyllning till växten som uppfann kardborrebandet: botanik, folktro, frön och odling. | ✅ Klar |
 | <img src="assets/tech-blogg.svg" width="56" alt=""> | **[tech-blogg](https://github.com/paokarlsson/tech-blogg)**<br>[Läs](https://paokarlsson.github.io/tech-blogg/) | Min blogg på svenska och engelska, byggd med Eleventy. | 🟢 Publicerad |
-
-## Ramverk
-
-| | Projekt | Beskrivning | Status |
-|:-:|---|---|---|
-| <img src="assets/spola.svg" width="56" alt=""> | **[Spola](https://github.com/paokarlsson/spola)** | Java 25-ramverk som gör det ett webb-API behöver från Spring Boot och Lombok, utan ett enda beroende utanför JDK:n. Byggs av AI-agenter efter behov. | 🟡 0.x, labb |
-| <img src="assets/sola.svg" width="56" alt=""> | **[Sola](https://github.com/paokarlsson/Sola)** | Frontendramverk utan beroenden och utan byggsteg. Syskon till Spola, och tillsammans ska de bli en fullstack helt utan beroenden. | 📐 Designfas |
